@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validar TOML y queries
+        run: |
+          python - <<'PY'
+          import pathlib, tomllib
+          tomllib.loads(pathlib.Path("languages.toml").read_text(encoding="utf-8"))
+          tomllib.loads(pathlib.Path("themes/forja.toml").read_text(encoding="utf-8"))
+          for f in ["runtime/queries/forja/highlights.scm", "runtime/queries/forja/locals.scm"]:
+              assert pathlib.Path(f).is_file(), f
+          print("Helix OK")
+          PY
