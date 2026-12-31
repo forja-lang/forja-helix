@@ -11,4 +11,4 @@ language-servers = ["forja-lsp"]
 
 [[grammar]]
 name = "forja"
-source = { git = "https://github.com/forja-lang/tree-sitter-forja", rev = "f42e58ff25340dbc8eb3c05384078ed0ea5b6241" }
+source = { git = "https://github.com/forja-lang/tree-sitter-forja", rev = "88f5848d5198a93c924f65a0fbc93d5ae3b0c942" }
