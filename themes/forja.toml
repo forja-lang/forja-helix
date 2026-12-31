@@ -1,0 +1,22 @@
+"ui.background" = { bg = "#080607" }
+"ui.text" = { fg = "#f5ede8" }
+"ui.linenr" = { fg = "#8e807a" }
+"ui.linenr.selected" = { fg = "#f5ede8" }
+"ui.cursorline" = { bg = "#120f10" }
+"ui.cursor" = { fg = "#080607", bg = "#ff8c69" }
+"ui.selection" = { bg = "#3a2528" }
+"ui.statusline" = { fg = "#f5ede8", bg = "#1e181a" }
+"ui.popup" = { fg = "#f5ede8", bg = "#1e181a" }
+"ui.border" = { fg = "#2d2325", bg = "#2d2325" }
+
+"comment" = { fg = "#8e807a", modifiers = ["italic"] }
+"keyword" = { fg = "#ff8c69", modifiers = ["bold"] }
+"constant.builtin" = { fg = "#ff8c69", modifiers = ["bold"] }
+"type" = { fg = "#82b1ff" }
+"function" = { fg = "#ffd666" }
+"function.builtin" = { fg = "#ffd666" }
+"string" = { fg = "#a3e68f" }
+"constant.numeric" = { fg = "#ffb74d" }
+"operator" = { fg = "#b0a09a" }
+"punctuation" = { fg = "#b0a09a" }
+"variable" = { fg = "#f5ede8" }
